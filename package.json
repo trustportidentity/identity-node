@@ -1,0 +1,61 @@
+{
+  "name": "@trustportidentity/identity-node",
+  "version": "1.0.0",
+  "description": "Official TrustPort Identity OAuth2/OIDC & SSO SDK for Node.js, Next.js, Express, NestJS, and Edge runtimes",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "edge-light": "./dist/edge.js",
+      "workerd": "./dist/edge.js",
+      "worker": "./dist/edge.js",
+      "browser": "./dist/edge.js",
+      "default": "./dist/index.js"
+    },
+    "./next": {
+      "types": "./dist/next.d.ts",
+      "default": "./dist/next.js"
+    },
+    "./express": {
+      "types": "./dist/express.d.ts",
+      "default": "./dist/express.js"
+    },
+    "./nestjs": {
+      "types": "./dist/nestjs.d.ts",
+      "default": "./dist/nestjs.js"
+    },
+    "./directory": {
+      "types": "./dist/directory.d.ts",
+      "default": "./dist/directory.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/*.test.mjs",
+    "prepare": "tsc"
+  },
+  "keywords": [
+    "trustport",
+    "oauth2",
+    "oidc",
+    "sso",
+    "pkce",
+    "jwks",
+    "nextjs",
+    "express",
+    "nestjs"
+  ],
+  "author": "TrustPort Identity",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
